@@ -405,12 +405,6 @@ export default function Home() {
             <AnimatedText animation="fade-in-up" delay={0.5}>
               <div className="flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-center">
                 <a
-                  href="#contact"
-                  className="group relative overflow-hidden rounded-full bg-white px-10 py-4 text-sm font-black text-black transition-all hover:scale-105 hover:shadow-[0_0_40px_rgba(255,255,255,0.3)]"
-                >
-                  HIRE ME
-                </a>
-                <a
                   href="#projects"
                   className="group rounded-full border border-white/10 bg-white/5 backdrop-blur-md px-10 py-4 text-sm font-bold text-white transition-all hover:bg-white/10 hover:border-white/30"
                 >
@@ -674,20 +668,6 @@ export default function Home() {
                 );
               })}
             </div>
-
-            {/* View More */}
-            <AnimatedText animation="fade-in-up" delay={0.5} className="mt-10 text-center">
-              <a
-                href="https://github.com/yuriikravchuk"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 text-cosmic-blue hover:text-cosmic-cyan transition-colors"
-              >
-                <Github className="h-5 w-5" />
-                View more on GitHub
-                <ArrowRight className="h-4 w-4" />
-              </a>
-            </AnimatedText>
           </div>
         </section>
 
@@ -1072,113 +1052,15 @@ export default function Home() {
 
         <div className="section-divider" />
 
-        {/* ============================================
-            CONTACT / CTA
-        ============================================ */}
-        <section
-          id="contact"
-          className="relative px-6 py-20"
-          aria-labelledby="contact-heading"
-        >
-          <div className="mx-auto max-w-3xl text-center">
-
-            <AnimatedText animation="fade-in-up">
-              <p className="mb-2 text-xs uppercase tracking-widest text-cosmic-blue">Get in Touch</p>
-              <h2 id="contact-heading" className="text-2xl font-semibold text-primary mb-3 md:text-4xl title-glow">
-                Let's Build Something Amazing
-              </h2>
-              <p className="text-secondary mb-8 max-w-xl mx-auto">
-                Have a project idea? Need a mobile app or AI solution?
-                I'm always excited to discuss new opportunities and challenges.
-              </p>
-            </AnimatedText>
-
-            {/* Contact Cards */}
-            <AnimatedText animation="fade-in-up" delay={0.2}>
-              <div className="grid gap-4 sm:grid-cols-3 mb-10">
-                <a
-                  href="mailto:yuriy.upwork02@gmail.com"
-                  className="group rounded-xl border border-white/12 bg-black/40 backdrop-blur-2xl p-5 hover:border-cosmic-blue/30 transition-all card-hover"
-                  aria-label="Send email to Yurii"
-                >
-                  <Mail className="h-6 w-6 text-cosmic-blue mx-auto mb-3" />
-                  <p className="text-xs text-muted mb-1">Email</p>
-                  <p className="text-sm text-secondary group-hover:text-primary transition-colors">yuriy.upwork02@gmail.com</p>
-                </a>
-                <a
-                  href="https://wa.me/380999081714"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="group rounded-xl border border-white/12 bg-black/40 backdrop-blur-2xl p-5 hover:border-cosmic-purple/30 transition-all card-hover"
-                  aria-label="Contact on WhatsApp"
-                >
-                  <Phone className="h-6 w-6 text-cosmic-purple mx-auto mb-3" />
-                  <p className="text-xs text-muted mb-1">WhatsApp</p>
-                  <p className="text-sm text-secondary group-hover:text-primary transition-colors">+380 99 908 1714</p>
-                </a>
-                <a
-                  href="https://t.me/yurii_kravchuk1004"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="group rounded-xl border border-white/12 bg-black/40 backdrop-blur-2xl p-5 hover:border-cosmic-pink/30 transition-all card-glow"
-                  aria-label="Contact on Telegram"
-                >
-                  <Send className="h-6 w-6 text-cosmic-pink mx-auto mb-3" />
-                  <p className="text-xs text-muted mb-1">Telegram</p>
-                  <p className="text-sm text-secondary group-hover:text-primary transition-colors">@yurii_kravchuk1004</p>
-                </a>
-              </div>
-            </AnimatedText>
-
-            {/* Primary CTA */}
-            <AnimatedText animation="scale-in-glow" delay={0.3}>
-              <div className="flex flex-col gap-4 sm:flex-row sm:justify-center mb-12">
-                <a
-                  href="mailto:yuriy.upwork02@gmail.com?subject=Project%20Inquiry&body=Hi%20Yurii%2C%0A%0AI'm%20interested%20in%20discussing%20a%20project%20with%20you.%0A%0AProject%20Type%3A%20%0ABudget%3A%20%0ATimeline%3A%20%0A%0ALooking%20forward%20to%20hearing%20from%20you!"
-                  className="group rounded-full bg-gradient-to-r from-cosmic-blue to-cosmic-purple px-8 py-4 text-base font-semibold text-white hover:shadow-xl hover:shadow-cosmic-purple/30 transition-all hover:scale-105"
-                >
-                  <span className="flex items-center justify-center gap-2">
-                    <MessageSquare className="h-5 w-5" />
-                    Start a Conversation
-                    <ArrowRight className="h-5 w-5 group-hover:translate-x-1 transition-transform" />
-                  </span>
-                </a>
-                <a
-                  href="https://t.me/yurii_kravchuk1004"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="rounded-full border border-white/15 px-8 py-4 text-base font-medium text-secondary hover:border-white/30 hover:text-primary transition-all flex items-center justify-center gap-2"
-                >
-                  <Send className="h-5 w-5" />
-                  Connect on Telegram
-                </a>
-              </div>
-            </AnimatedText>
-
-            {/* Stats Reminder */}
-            <AnimatedText animation="fade-in-up" delay={0.4}>
-              <div className="flex flex-wrap justify-center gap-8 mb-12 py-6 border-y border-white/8">
-                {STATS.map((stat) => (
-                  <div key={stat.label} className="text-center">
-                    <stat.icon className="h-5 w-5 text-cosmic-cyan mx-auto mb-1" />
-                    <p className="text-xl font-bold text-primary">{stat.value}</p>
-                    <p className="text-xs text-muted">{stat.label}</p>
-                  </div>
-                ))}
-              </div>
-            </AnimatedText>
-
-            {/* Footer */}
-            <footer className="text-center">
-              <p className="text-sm text-muted mb-2">
-                © {new Date().getFullYear()} Yurii Kravchuk. Built with Next.js, Three.js & ❤️
-              </p>
-              <p className="text-xs text-muted">
-                Lviv, Ukraine • Open to remote opportunities worldwide
-              </p>
-            </footer>
-          </div>
-        </section>
+        {/* Footer */}
+        <footer className="text-center px-6 py-12">
+          <p className="text-sm text-muted mb-2">
+            © {new Date().getFullYear()} Yurii Kravchuk. Built with Next.js, Three.js & ❤️
+          </p>
+          <p className="text-xs text-muted">
+            Lviv, Ukraine • Open to remote opportunities worldwide
+          </p>
+        </footer>
       </main>
     </div>
   );
